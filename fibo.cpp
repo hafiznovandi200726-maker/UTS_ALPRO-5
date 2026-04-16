@@ -25,7 +25,7 @@ int main (){
         b = c; 
 
     }                                     
-  cout<<"'Total : ' "<< jumlah;   
+  cout<<"Output = "<< jumlah;   
 
     
 }
